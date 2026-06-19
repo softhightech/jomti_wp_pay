@@ -1,0 +1,15 @@
+#mainform h2 {
+    font-weight: 600;
+}
+
+input[name="woocommerce_jomti_zazu_api_key"] {
+    letter-spacing: 0.08em;
+}
+
+#woocommerce_jomti_zazu_description {
+    min-height: 80px;
+}
+
+.jomti-backend-hint {
+    margin-top: 8px;
+}

@@ -1,0 +1,41 @@
+.jomti-checkout-loading {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-left: 4px solid #0a6bbf;
+    border-radius: 6px;
+    background: linear-gradient(180deg, #f5faff 0%, #ecf5ff 100%);
+    color: #10243f;
+    font-weight: 600;
+}
+
+.payment_method_jomti_zazu .payment_box,
+.wc-block-components-payment-method .jomti-checkout-card--blocks {
+    border: 1px solid #d8e8f8;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    box-shadow: 0 6px 16px rgba(9, 45, 80, 0.06);
+}
+
+.jomti-checkout-card {
+    margin-top: 10px;
+    padding: 12px;
+}
+
+.jomti-checkout-card__title {
+    margin: 0 0 6px;
+    color: #113357;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.jomti-checkout-card__text {
+    margin: 0;
+    color: #2a4666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.wc_payment_method.payment_method_jomti_zazu > label img {
+    max-height: 24px;
+    vertical-align: middle;
+}
